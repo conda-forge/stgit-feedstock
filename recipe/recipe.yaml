@@ -1,5 +1,5 @@
 context:
-  version: "2.7.0"
+  version: "2.7.1"
 
 package:
   name: stgit
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/stacked-git/stgit/archive/v${{ version }}.tar.gz
-  sha256: a671dcd34aff5c165330c362ee4bae5415a1c047799386f0c1002df496f16fd4
+  sha256: 27301b85610149ae83525381ad82480ad44c5704372871674ebe38cb3f8fa4df
 
 build:
   number: 0
